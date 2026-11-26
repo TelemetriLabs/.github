@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://telemetrilabs.com">Website &amp; Publications</a> ·
-  <a href="mailto:hello@telemetrilabs.com">Contact</a>
+  <a href="mailto:contact@telemetrilabs.com">Contact</a>
 </p>
 
 ---

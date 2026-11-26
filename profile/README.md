@@ -1,5 +1,3 @@
-# TelemetriLabs.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TelemetriLabs/.github/main/profile/banner-dark.svg" />
@@ -8,72 +6,64 @@
   </picture>
 </p>
 
+<h3 align="center">The evidence behind the findings.</h3>
+
 <p align="center">
-  Independent industrial cybersecurity research, technical investigations, and supporting work.
+  Notes, scripts, configurations, captures, and test harnesses from <strong>TelemetriLabs</strong> investigations,
+  kept open so you can check our work instead of taking our word for it.
 </p>
 
 <p align="center">
-  <a href="https://telemetrilabs.com">Website &amp; Publications</a> ·
-  <a href="mailto:contact@telemetrilabs.com">Contact</a>
+  <a href="https://telemetrilabs.com/research">Read the publications</a> ·
+  <a href="mailto:contact@telemetrilabs.com">Get in touch</a>
 </p>
 
----
+<hr />
 
-## Research & Technical Work
+## What lives here
 
-This organization serves as a repository for technical work associated with TelemetriLabs.
+Our published write-ups live on <a href="https://telemetrilabs.com">telemetrilabs.com</a>. This organization holds supporting material behind our investigations, alongside technical work that stands on its own.
 
-Material published here may accompany formal publications, document an investigation, preserve experimental work, provide supporting technical artifacts, or explore questions that warrant further examination.
+Repositories may contain research artifacts, experimental implementations, scripts, configurations, captures, test harnesses, technical notes, or other material relevant to the work. Some accompany published investigations; others document independent work, ongoing exploration, or questions that warrant further examination.
 
-Repositories may contain code, configurations, test environments, technical documentation, observations, evidence, or other material relevant to the work. Some are organized around a specific investigation; others may stand independently.
+Not everything here is a finished publication. Some material is exploratory, incomplete, or maintained as a technical record.
 
+## Research record
 
-## Research Record
+Published findings present the investigation, its analysis, and conclusions. Supporting material provides additional context into how the work was conducted.
 
-Published research and technical write-ups are available through the [TelemetriLabs website](https://telemetrilabs.com).
+Where available, repositories preserve implementation details, experimental conditions, supporting evidence, reproduction material, and technical observations that may not fit within the published account.
 
-Repositories provide access to material beyond the published account where applicable like implementation details, supporting artifacts, experimental setups, scripts, and additional technical context.
+The relationship between a publication and its supporting repositories is indicated where relevant. Material that exists independently of a publication is documented in its own context.
 
-The relationship between a publication and its supporting repositories is documented where relevant. Work that exists independently of a publication remains accessible in its own context.
+## Evidence & interpretation
 
-## Technical Integrity
+Technical observations, supporting evidence, analysis, and conclusions should remain distinguishable wherever applicable. Findings are grounded in what was examined and established, rather than assumptions about behavior or security.
 
-Technical material is presented with attention to its context, reproducibility, and limitations.
+### Scope & conditions
 
-**Scope & conditions**
+Observations belong to the conditions under which they were obtained. Environments, configurations, constraints, assumptions, and relevant testing boundaries matter when interpreting results.
 
-Results and observations belong to the conditions under which they were obtained. Environment details, configurations, assumptions, and relevant constraints should be considered when interpreting or reproducing the work.
+### Research status
 
-**Evidence & interpretation**
+Repositories may contain completed work, active investigations, experimental implementations, preliminary observations, or incomplete material. Status and limitations are documented within the respective repository where applicable.
 
-Technical observations, supporting evidence, analysis, and conclusions should be distinguishable wherever applicable. Interpretations should remain grounded in what was examined and established.
+### Reproducibility
 
-**Research status**
+Scripts, configurations, test procedures, and supporting artifacts are made available where possible. Reproduction may depend on specific tooling, versions, environments, or conditions documented alongside the material.
 
-Repositories may contain completed work, active investigations, experimental implementations, preliminary observations, or incomplete material. Their status and limitations are documented within the respective repository where applicable.
+## Using the material
 
-**Reproducibility**
+Before reproducing, adapting, or extending any work, review the relevant repository documentation, requirements, licensing, environment, and limitations.
 
-Scripts, configurations, test procedures, and supporting artifacts are provided where available. Reproduction may require additional dependencies, specific environments, or conditions documented alongside the material.
-
-## Using the Material
-
-Before reproducing, adapting, or extending work published here, consult the relevant repository documentation.
-
-Review its scope, dependencies, environment, instructions, licensing, and limitations. Sanitized, partial, or selected artifacts should not be assumed to represent the entirety of an investigation.
-
-Unless explicitly stated otherwise, observations should not be generalized beyond the conditions under which they were established.
-
-## Further Reading
-
-The published research record, technical articles, and institutional information are maintained on the TelemetriLabs website.
-
-<p align="center">
-  <a href="https://telemetrilabs.com">telemetrilabs.com</a>
-</p>
+Sanitized, partial, or selected artifacts should not be assumed to represent the entirety of an investigation. Results should not be generalized beyond the conditions under which they were established without further validation.
 
 ---
 
 <p align="center">
-  <sub>TelemetriLabs LTD · ICS/OT Security Assurance and Evaluation</sub>
+  <sub>
+    <strong>TelemetriLabs LTD</strong> ·
+    <a href="https://telemetrilabs.com">telemetrilabs.com</a> ·
+    <a href="mailto:hello@telemetrilabs.com">contact@telemetrilabs.com</a>
+  </sub>
 </p>

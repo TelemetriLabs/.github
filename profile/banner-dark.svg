@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#1A1A19"/><rect x=".5" y=".5" width="1199" height="299" fill="none" stroke="#343330"/>
+<text x="48" y="37" fill="#858077" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">TELEMETRILABS · TECHNICAL RESEARCH</text>
+<text x="1152" y="37" text-anchor="end" fill="#858077" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">RESEARCH HUB</text>
+<line x1="48" y1="54" x2="1152" y2="54" stroke="#302F2C"/>
+<line x1="716" y1="74" x2="716" y2="262" stroke="#302F2C"/>
+<text x="48" y="130" fill="#ECE9E2" font-family="Georgia, 'Times New Roman', serif" font-size="45" letter-spacing="-.8">TelemetriLabs.</text>
+<text x="48" y="171" fill="#B8B3A8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">Independent industrial cybersecurity assurance and evaluation.</text>
+<text x="48" y="195" fill="#B8B3A8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">Investigations, research, and technical records.</text>
+<line x1="48" y1="234" x2="668" y2="234" stroke="#302F2C"/>
+<text x="48" y="256" fill="#858077" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">INDEPENDENT ANALYSIS · EVIDENCE · ENGINEERING RELEVANCE</text>
+<!-- diagram plate -->
+<rect x="750" y="78" width="402" height="178" fill="none" stroke="#343330"/>
+<text x="770" y="98" fill="#858077" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.6">ANALYTICAL PLATE / 01</text>
+<!-- inner architecture -->
+<rect x="780" y="112" width="340" height="112" fill="none" stroke="#44413B"/>
+<rect x="810" y="130" width="104" height="70" fill="none" stroke="#44413B"/>
+<rect x="944" y="122" width="144" height="38" fill="none" stroke="#44413B"/>
+<rect x="944" y="180" width="144" height="26" fill="none" stroke="#44413B"/>
+<!-- vertical boundary and signal trace -->
+<line x1="928" y1="112" x2="928" y2="224" stroke="#302F2C" stroke-dasharray="3 5"/>
+<path d="M790 166 H828 M840 166 H876 H900 V145 H914 M942 145 H968 M982 145 H1018 V192 H1048 M1060 192 H1104" fill="none" stroke="#9B9A72" stroke-width="1.5"/>
+<circle cx="834" cy="166" r="4" fill="#9B9A72"/><circle cx="900" cy="166" r="3" fill="#9B9A72"/><circle cx="1018" cy="145" r="4" fill="#9B9A72"/><circle cx="1048" cy="192" r="3" fill="#9B9A72"/>
+<!-- measurement ticks -->
+<path d="M780 108 v-5 m20 5 v-3 m20 3 v-5 m20 5 v-3 m20 3 v-5 m20 5 v-3 m20 3 v-5 m20 5 v-3 m20 3 v-5 m20 5 v-3 m20 3 v-5 m20 5 v-3 m20 3 v-5 m20 5 v-3 m20 3 v-5 m20 5 v-3 m20 3 v-5" stroke="#858077" stroke-width=".8" fill="none"/>
+<text x="770" y="239" fill="#858077" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.3">OBSERVE / EXAMINE / ESTABLISH</text>
+</svg>
